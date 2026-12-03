@@ -1,0 +1,14 @@
+# Data and outputs
+data/*
+!data/README.md
+*.gdb/
+output/*
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+
+# OS
+.DS_Store
